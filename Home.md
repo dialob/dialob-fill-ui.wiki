@@ -1,3 +1,5 @@
 # Introduction
 
-[[Protocol description]]
+* [[API description]]
+* [[Protocol description]]
+* [[Custom styling]]
